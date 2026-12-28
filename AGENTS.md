@@ -1,8 +1,8 @@
 # AGENTS.md
 
-YouTubeチャンネル分析リポジトリで作業するすべてのエージェントと人間に共通する方針
-チャンネル固有の調査要件は `docs/<slug>-analysis.md` に書き、ここには書かない
-分析方法の基準は [methodology/](methodology/README.md) にある
+YouTubeチャンネル分析リポジトリで作業するすべてのエージェントと人間に共通する方針。
+チャンネル固有の調査要件は `docs/<slug>-analysis.md` に書き、ここには書かない。
+分析方法の基準は [methodology/](methodology/README.md) にある。
 
 ## URLだけの依頼
 

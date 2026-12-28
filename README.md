@@ -1,6 +1,6 @@
 # youtube-channel-analysis
 
-YouTubeチャンネルの成長要因を、公開データの定量分析と動画内容の定性分析で調べるための共通基盤
+YouTubeチャンネルの成長要因を、公開データの定量分析と動画内容の定性分析で調べるための共通基盤。
 
 - 共通の作業方針：[AGENTS.md](AGENTS.md)
 - 分析方法（標準工程・指標・分類・品質基準・変更履歴）：[methodology/](methodology/README.md)
@@ -54,7 +54,7 @@ docs/           調査指示書・コーディング基準・作業記録
 tests/          分析処理の自動テスト
 ```
 
-共通コードは `src/`、チャンネル固有のものは `config/`・`data/<slug>/`・`reports/<slug>/`・`docs/<slug>-*.md` に分ける
+共通コードは `src/`、チャンネル固有のものは `config/`・`data/<slug>/`・`reports/<slug>/`・`docs/<slug>-*.md` に分ける。
 
 ## セットアップ
 
@@ -70,7 +70,7 @@ python3 -m venv .venv
 
 ## 実行手順
 
-`<slug>` は `config/channels/<slug>.toml` のファイル名
+`<slug>` は `config/channels/<slug>.toml` のファイル名。
 
 ### Phase 1 収集
 
@@ -104,7 +104,7 @@ python3 -m venv .venv
 .venv/bin/python -m ycanalysis.analyze.phase3 <slug> sheet --vid=ID       # 目視用のフレーム一覧
 ```
 
-`-` で始まる動画IDがあるため、ID は `--` の後ろ、または `--vid=ID` の形で渡す
+`-` で始まる動画IDがあるため、ID は `--` の後ろ、または `--vid=ID` の形で渡す。
 
 ### Phase 4 比較
 
@@ -138,7 +138,7 @@ python3 -m venv .venv
 | 画像 | Pillow・ffmpeg | サムネイルの色特徴、一覧画像、シーン変化によるカット検出 |
 | グラフ | matplotlib | Markdown 報告書に埋め込む静的PNG |
 
-YouTube Data API v3 を使う場合の制約：公開後の日次再生数・視聴維持率・CTR・登録転換率は API でも取得できない（チャンネル所有者の YouTube Analytics のみ）。取得できる項目は yt-dlp と同等のため、今回は yt-dlp で代替した
+YouTube Data API v3 を使う場合の制約：公開後の日次再生数・視聴維持率・CTR・登録転換率は API でも取得できない（チャンネル所有者の YouTube Analytics のみ）。取得できる項目は yt-dlp と同等のため、今回は yt-dlp で代替した。
 
 ## データの扱い
 
