@@ -2,8 +2,6 @@
 
 YouTubeチャンネルの成長要因を、公開データの定量分析と動画内容の定性分析で調べるための共通基盤
 
-Claude Code を使用して構築・分析した
-
 - 共通の作業方針：[AGENTS.md](AGENTS.md)
 - 分析方法（標準工程・指標・分類・品質基準・変更履歴）：[methodology/](methodology/README.md)
 - 調査一覧
